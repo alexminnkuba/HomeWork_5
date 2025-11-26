@@ -1,0 +1,4 @@
+Alex:$2y$10$../k4g7rRJsb/Q2HpZjTo.JApMBcVtj4i1xBfI8.IZ0bOPbgQh0FC:alex@email.com
+Ivan:$2y$10$L9IyLwczKUKVri.eAJnPmO896x6ouVV/jysOYT.X4TzlmXYwwTD6W:ivan@email.com
+User:$2y$10$YQgLg/MhzaEF8TZqFpOaNu6aaEL4tKZO5xcDr9zUvXnEj/9tdB.oC:user@email.com
+Admin:$2y$10$PqNMIQyJO5.p.ZNpl3llgOeuX6hFWZSFEfG8ylb7TNNFPN288r8bu:admin@email.com
